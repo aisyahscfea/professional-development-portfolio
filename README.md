@@ -28,4 +28,4 @@ Speaker: Assoc. Prof. Dr. Haji Mohamad Hafis Izran bin Ishak
 Topic: From Developer to CEO - The Perfect Blend of Technology and Business
 
 ### Poster
-[View our poster](A2_Poster.pdf)
+[View our poster](assignments/A2_Poster.pdf)
