@@ -7,12 +7,12 @@ As for my career target, I am most interested in the Penetration Tester role how
 
 ## Skills & Interests:
 - Soft skills: adaptability, leadership, collaboration, communication, decision-making
-- Hard skills: Writing, ... (++ more that I am still learning: C++, Java, Python, Operating System, etc)
+- Hard skills: writing, ... (++ more that I am still learning: C++, Java, Python, Operating System, etc)
 - Language proficiency: Malay (Native), English (MUET BAND 4.5 = CEFR B2)
-- Interest & learning goals: speaking Mandarin (currently taking classes), ethical hacking, familiarity with cybersecurity tools, diplomacy, information security, online privacy.
+- Interest & learning goals: speaking Mandarin (currently taking classes), ethical hacking, familiarity with cybersecurity tools, diplomacy, information security, online privacy
 
 ## Assignment 1
-A video interview from our group visit to NALI 2026.  
+An interview video from our visit to New Academia Learning Innovation (NALI 2026).  
 
 What's in the video:
 - task explanation
@@ -23,7 +23,7 @@ What's in the video:
 [Watch our interview on YouTube](https://youtu.be/ESD66AmlHTc)
 
 ## Assignment 2
-A poster from an industrial talk.  
+A poster for Industry Talk 1.  
 Speaker: Assoc. Prof. Dr. Haji Mohamad Hafis Izran bin Ishak  
 Topic: From Developer to CEO - The Perfect Blend of Technology and Business
 
