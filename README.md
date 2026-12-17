@@ -29,3 +29,8 @@ Topic: From Developer to CEO - The Perfect Blend of Technology and Business
 
 ### Poster
 [View our poster](assignments/A2_Poster.pdf)
+
+## PC Assemble Lab
+Where we learned to disassemble and assemble a PC, learn the components of a PC and collaborate together to ensure the assembled PC is functional.
+
+![Lab](assignments/pcAssembleLab.jpg)
