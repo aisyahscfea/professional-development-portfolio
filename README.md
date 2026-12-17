@@ -2,7 +2,8 @@
 This is my first professional development portfolio since it is one of my tasks for my course Technology and Information System SECP1513. I am glad to share my learning progress here as a reference for my future self and perhaps as motivation for others.
 
 ## Introduction:
-Hey there! Nice seeing you here. My name is Aisyah Sofea. I am a first-year Computer Science student, specializing in Networking & Computer Security. I am currently studying in Universiti Teknologi Malaysia (UTM). I completed my matriculation studies in Kolej Matrikulasi Perak, which is where I learned some basic Java. As for my career target, I am most interested in the Penetration Tester role but I am willing to explore other roles to broaden my knowledge within cybersecurity.
+Hey there! Nice seeing you here. My name is Aisyah Sofea. I am a first-year Computer Science student, specializing in Networking & Computer Security. I am currently studying in Universiti Teknologi Malaysia (UTM). I completed my matriculation studies in Kolej Matrikulasi Perak (KMPk).   
+As for my career target, I am most interested in the Penetration Tester role however I am still willing to explore other roles to broaden my knowledge within cybersecurity field.
 
 ## Skills & Interests:
 - Soft skills: adaptability, leadership, collaboration, communication, decision-making
@@ -14,7 +15,7 @@ Hey there! Nice seeing you here. My name is Aisyah Sofea. I am a first-year Comp
 A video interview from our group visit to NALI 2026.  
 
 What's in the video:
-- task explaination
+- task explanation
 - our team's interview with the project researcher
 - our team's reflection of the event
 
