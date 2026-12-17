@@ -9,3 +9,22 @@ Hey there! Nice seeing you here. My name is Aisyah Sofea. I am a first-year Comp
 - Hard skills: Writing, ... (++ more that I am still learning: C++, Java, Python, Operating System, etc)
 - Language proficiency: Malay (Native), English (MUET BAND 4.5 = CEFR B2)
 - Interest & learning goals: speaking Mandarin (currently taking classes), ethical hacking, familiarity with cybersecurity tools, diplomacy, information security, online privacy.
+
+## Assignment 1
+A video interview from our group visit to NALI 2026.  
+
+What's in the video:
+- task explaination
+- our team's interview with the project researcher
+- our team's reflection of the event
+
+### Video
+[Watch our interview on YouTube](https://youtu.be/ESD66AmlHTc)
+
+## Assignment 2
+A poster from an industrial talk.  
+Speaker: Assoc. Prof. Dr. Haji Mohamad Hafis Izran bin Ishak  
+Topic: From Developer to CEO - The Perfect Blend of Technology and Business
+
+### Poster
+[View our poster](A2_Poster.pdf)
