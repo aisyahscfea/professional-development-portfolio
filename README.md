@@ -1,5 +1,5 @@
 # Welcome!
-This is my first professional development portfolio. I am glad to share my learning progress here as a reference for my future self and perhaps as motivation for others.
+This is my first professional development portfolio. I am glad to share my learning progress here as a reference for my future self, as information for future employers and perhaps as a motivation for others.
 
 ## Introduction:
 Hey there! Nice seeing you here. My name is Aisyah Sofea. I am a first-year Computer Science student, specializing in Networking & Computer Security. I am currently studying in Universiti Teknologi Malaysia (UTM). I completed my matriculation studies in Kolej Matrikulasi Perak (KMPk).   
