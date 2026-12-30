@@ -35,3 +35,20 @@ Topic: From Developer to CEO - The Perfect Blend of Technology and Business
 Where we learned to disassemble and assemble a PC, identify the components of a PC and collaborate together to ensure the assembled PC is functional.
 
 ![Lab](assignments/pcAssembleLab.jpg)
+
+## Assignment 3
+An academic report for Industry Talk 3
+Speaker: Mr Eric Low
+Topic: IoT in Action: Connecting Technology to Real-World Solutions
+
+### Report
+[View our report]()
+
+## Assignment 4
+A newsletter for Industry Talk 4
+Speaker: Ts. Nor Faiz Bin Muhammad Noor
+Topic: Future Career for CS/IT Graduates
+
+### Newsletter
+[View our newsletter](assignments/A4_)
+
